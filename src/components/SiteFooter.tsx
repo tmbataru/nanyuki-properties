@@ -1,8 +1,19 @@
 
 import Link from "next/link";
+import { cacheLife } from "next/cache";
 import { contact } from "@/lib/contact";
 
-export default function SiteFooter() {
+// Cache Components rejects uncached clock reads while prerendering. Refreshing
+// daily keeps the copyright year from lagging long after New Year.
+async function getCurrentYear() {
+  "use cache";
+  cacheLife("days");
+  return new Date().getFullYear();
+}
+
+export default async function SiteFooter() {
+  const year = await getCurrentYear();
+
   return (
     <footer className="site-footer">
       <div className="footer-main">
@@ -63,7 +74,7 @@ export default function SiteFooter() {
 
       <div className="footer-bottom">
         <p>
-          © {new Date().getFullYear()} Nanyuki Properties.
+          © {year} Nanyuki Properties.
           All rights reserved.
         </p>
 
