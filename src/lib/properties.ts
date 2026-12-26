@@ -3,6 +3,9 @@ export type PropertyCategory =
   | "House"
   | "Rental"
   | "Land"
+  | "Hotel"
+  | "BnB"
+  | "Commercial"
   | "Holiday stay";
 
 export type Property = {

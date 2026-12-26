@@ -1752,3 +1752,252 @@ img {
     padding: 18px;
   }
 }
+
+/* =========================================
+   NANYUKI PROPERTIES MARKETPLACE
+========================================= */
+
+.marketplace-page {
+  min-height: 100vh;
+  background: #faf9f5;
+}
+
+.marketplace-hero {
+  background: #12372a;
+  color: white;
+  padding: 85px 25px 100px;
+}
+
+.marketplace-hero-inner {
+  max-width: 1280px;
+  margin: auto;
+}
+
+.marketplace-hero .section-eyebrow {
+  color: #d9ae68;
+  letter-spacing: 2px;
+}
+
+.marketplace-hero h1 {
+  margin: 20px 0;
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.15;
+}
+
+.marketplace-hero h1 span {
+  color: #d9ae68;
+}
+
+.marketplace-hero-inner > p:last-child {
+  max-width: 650px;
+  color: #e0e7e1;
+  line-height: 1.8;
+}
+
+.marketplace-container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 65px 25px 90px;
+}
+
+.marketplace-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.marketplace-eyebrow {
+  color: #a57932;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.marketplace-heading h2 {
+  margin: 8px 0;
+  color: #12372a;
+  font-family: Georgia, serif;
+  font-size: 34px;
+}
+
+.marketplace-heading p {
+  color: #747d76;
+  font-size: 14px;
+}
+
+.marketplace-count {
+  color: #12372a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.marketplace-filter-panel {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e9e8e0;
+  box-shadow: 0 8px 25px rgba(18, 55, 42, 0.05);
+  margin-bottom: 45px;
+}
+
+.marketplace-search,
+.marketplace-filter-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.marketplace-search {
+  margin-bottom: 20px;
+}
+
+.marketplace-search label,
+.marketplace-filter-grid label {
+  color: #12372a;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.marketplace-search input,
+.marketplace-filter-grid input,
+.marketplace-filter-grid select {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: 0 13px;
+  background: #faf9f5;
+  border: 1px solid #e4e5dc;
+  border-radius: 3px;
+  outline: none;
+  color: #26382e;
+  font-size: 13px;
+}
+
+.marketplace-search input:focus,
+.marketplace-filter-grid input:focus,
+.marketplace-filter-grid select:focus {
+  border-color: #12372a;
+}
+
+.marketplace-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.marketplace-clear-button {
+  margin-top: 20px;
+  padding: 9px 15px;
+  background: transparent;
+  border: 1px solid #d9ae68;
+  color: #12372a;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.marketplace-results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  gap: 15px;
+}
+
+.marketplace-results-heading h3 {
+  color: #12372a;
+  font-family: Georgia, serif;
+  font-size: 23px;
+}
+
+.marketplace-results-heading span {
+  color: #747d76;
+  font-size: 12px;
+}
+
+.marketplace-property-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.marketplace-empty {
+  padding: 65px 25px;
+  text-align: center;
+  background: white;
+  border: 1px solid #e9e8e0;
+}
+
+.marketplace-empty-icon {
+  color: #d9ae68;
+  font-size: 48px;
+}
+
+.marketplace-empty h3 {
+  margin: 15px 0;
+  color: #12372a;
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.marketplace-empty p {
+  max-width: 480px;
+  margin: 0 auto 20px;
+  color: #747d76;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.marketplace-disclaimer {
+  margin-top: 35px;
+  color: #747d76;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .marketplace-filter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .marketplace-property-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .marketplace-hero {
+    padding: 60px 20px 70px;
+  }
+
+  .marketplace-container {
+    padding: 45px 16px 65px;
+  }
+
+  .marketplace-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .marketplace-heading h2 {
+    font-size: 29px;
+  }
+
+  .marketplace-filter-panel {
+    padding: 17px;
+  }
+
+  .marketplace-filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .marketplace-property-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .marketplace-results-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
