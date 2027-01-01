@@ -1,4 +1,4 @@
-
+﻿
 "use client";
 
 import { useMemo, useState } from "react";
@@ -249,7 +249,7 @@ export default function MarketplaceClient({
         ) : (
           <div className="marketplace-empty">
             <div className="marketplace-empty-icon">
-              ⌕
+              Γîò
             </div>
 
             <h3>No matching properties found</h3>

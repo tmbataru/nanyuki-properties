@@ -1,4 +1,4 @@
-
+﻿
 import Link from "next/link";
 import PropertyCard from "@/components/PropertyCard";
 import { properties } from "@/lib/properties";
@@ -98,7 +98,7 @@ export default function HomePage() {
 
           <div className="hero-actions">
             <Link href="/properties" className="hero-primary-button">
-              Explore Properties <span>→</span>
+              Explore Properties <span>â†’</span>
             </Link>
 
             <Link href="#list-with-us" className="hero-secondary-button">
@@ -107,8 +107,8 @@ export default function HomePage() {
           </div>
 
           <div className="hero-location">
-            <span>⌖</span>
-            NANYUKI · LAIKIPIA COUNTY · KENYA
+            <span>âŒ–</span>
+            NANYUKI Â· LAIKIPIA COUNTY Â· KENYA
           </div>
         </div>
 
@@ -142,7 +142,7 @@ export default function HomePage() {
             </div>
 
             <button type="submit">
-              Search <span>→</span>
+              Search <span>â†’</span>
             </button>
           </form>
         </div>
@@ -164,7 +164,7 @@ export default function HomePage() {
           </div>
 
           <Link href="/properties" className="professional-text-link">
-            Explore marketplace →
+            Explore marketplace â†’
           </Link>
         </div>
 
@@ -182,7 +182,7 @@ export default function HomePage() {
               <div className="professional-category-content">
                 <h3>{category.title}</h3>
                 <p>{category.description}</p>
-                <span>Explore category →</span>
+                <span>Explore category â†’</span>
               </div>
             </Link>
           ))}
@@ -205,7 +205,7 @@ export default function HomePage() {
           </div>
 
           <Link href="/properties" className="professional-text-link">
-            View all listings →
+            View all listings â†’
           </Link>
         </div>
 
@@ -283,7 +283,7 @@ export default function HomePage() {
             href="/properties?category=Hotel"
             className="professional-dark-button"
           >
-            Explore Accommodation →
+            Explore Accommodation â†’
           </Link>
         </div>
       </section>
@@ -312,9 +312,9 @@ export default function HomePage() {
           </p>
 
           <div className="partner-benefits">
-            <span>✓ Professional property presentation</span>
-            <span>✓ Dedicated listing opportunities</span>
-            <span>✓ Direct customer enquiries</span>
+            <span>âœ“ Professional property presentation</span>
+            <span>âœ“ Dedicated listing opportunities</span>
+            <span>âœ“ Direct customer enquiries</span>
           </div>
 
           <a
@@ -323,7 +323,7 @@ export default function HomePage() {
             rel="noopener noreferrer"
             className="partner-button"
           >
-            Become a Listing Partner →
+            Become a Listing Partner â†’
           </a>
 
           <p className="partner-small-note">
@@ -426,7 +426,7 @@ export default function HomePage() {
           </p>
 
           <Link href="/#list-with-us" className="professional-text-link">
-            Discover partnership opportunities →
+            Discover partnership opportunities â†’
           </Link>
         </div>
       </section>
@@ -436,7 +436,7 @@ export default function HomePage() {
       <section className="professional-contact">
         <div>
           <span className="professional-eyebrow">
-            LET'S START A CONVERSATION
+            LET&apos;S START A CONVERSATION
           </span>
 
           <h2>Looking for a Property or Ready to List Yours?</h2>
@@ -469,3 +469,4 @@ export default function HomePage() {
     </div>
   );
 }
+

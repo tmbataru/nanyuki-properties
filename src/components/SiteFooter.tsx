@@ -1,8 +1,14 @@
-
-import Link from "next/link";
+﻿import Link from "next/link";
 import { contact } from "@/lib/contact";
 
-export default function SiteFooter() {
+async function getCurrentYear() {
+  "use cache";
+  return new Date().getFullYear();
+}
+
+export default async function SiteFooter() {
+  const currentYear = await getCurrentYear();
+
   return (
     <footer className="site-footer">
       <div className="footer-main">
@@ -25,6 +31,8 @@ export default function SiteFooter() {
           <Link href="/properties?category=House">Houses</Link>
           <Link href="/properties?category=Rental">Rentals</Link>
           <Link href="/properties?category=Land">Land and Plots</Link>
+          <Link href="/properties?category=Hotel">Hotels</Link>
+          <Link href="/properties?category=BnB">BnBs</Link>
           <Link href="/properties?category=Holiday%20stay">
             Holiday Stays
           </Link>
@@ -63,7 +71,7 @@ export default function SiteFooter() {
 
       <div className="footer-bottom">
         <p>
-          © {new Date().getFullYear()} Nanyuki Properties.
+          &copy; {currentYear} Nanyuki Properties.
           All rights reserved.
         </p>
 

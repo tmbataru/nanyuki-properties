@@ -27,17 +27,22 @@ export default function PropertyCard({
         </span>
 
         {property.featured && (
-          <span className="featured-label">Featured</span>
+          <span className="featured-label">
+            Featured
+          </span>
         )}
 
         {property.isDemo && (
-          <span className="demo-label">Sample listing</span>
+          <span className="demo-label">
+            Sample listing
+          </span>
         )}
       </Link>
 
       <div className="property-card-content">
         <p className="property-location">
-          <span>⌖</span> {property.location}
+          <span aria-hidden="true">📍</span>{" "}
+          {property.location}
         </p>
 
         <h3>
@@ -55,7 +60,9 @@ export default function PropertyCard({
             <span>{property.bathrooms} Bathrooms</span>
           )}
 
-          {property.size && <span>{property.size}</span>}
+          {property.size && (
+            <span>{property.size}</span>
+          )}
         </div>
 
         <div className="property-card-bottom">
@@ -68,7 +75,7 @@ export default function PropertyCard({
             href={`/properties/${property.slug}`}
             className="view-property"
           >
-            View Details →
+            View Property &rarr;
           </Link>
         </div>
       </div>

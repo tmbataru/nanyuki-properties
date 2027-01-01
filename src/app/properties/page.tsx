@@ -1,4 +1,4 @@
-
+﻿import { Suspense } from "react";
 import MarketplaceClient from "./MarketplaceClient";
 
 type PageProps = {
@@ -7,7 +7,7 @@ type PageProps = {
   }>;
 };
 
-export default async function PropertiesPage({
+async function MarketplaceContent({
   searchParams,
 }: PageProps) {
   const params = await searchParams;
@@ -16,5 +16,23 @@ export default async function PropertiesPage({
     <MarketplaceClient
       initialCategory={params.category ?? "All categories"}
     />
+  );
+}
+
+export default function PropertiesPage({
+  searchParams,
+}: PageProps) {
+  return (
+    <Suspense
+      fallback={
+        <main className="marketplace-page">
+          <div className="marketplace-container">
+            <p>Loading properties...</p>
+          </div>
+        </main>
+      }
+    >
+      <MarketplaceContent searchParams={searchParams} />
+    </Suspense>
   );
 }
